@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>accumulation_lab</ID>
+  <Name>自增长实验室 / Accumulation Lab</Name>
+  <Author>Astriclypeus, DeepSeek v4.1 Flash</Author>
+  <ModVersion>1.0.2</ModVersion>
+  <Description><![CDATA[
+新增物品：
+
+1. “本源”自动补充费洛蒙香水（self_refilling_pheromone_perfume）
+   - 将 “本源”费洛蒙香水 拖动至 “同步”自动补充神经活性香水 合成
+   - “同步”神经活性香水 拖动至 “本源”自动补充费洛蒙香水 可还原为 “同步”自动补充神经活性香水
+
+2. 超级酵母生物反应器（wine_superyeast_infinite）
+   - 超级酵母 拖动至 任意生物反应器 合成
+   - 只有在预计品质为 琼浆玉液（分数 >= 6）时自动开始发酵（可开关）
+
+3. 合成酵母生物反应器（wine_yeast_red_infinite）
+   - 合成酵母 拖动至 任意生物反应器 合成
+   - 只有在预计品质为 难以下咽（分数 <= 0）或酒瓶为空时自动开始发酵（可开关）
+]]></Description>
+  <GameVersions>
+    <Version>0.46D</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>AccumulationLab.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

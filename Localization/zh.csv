@@ -1,0 +1,13 @@
+# key,value — loaded by ModLoader from Localization/<locale>.csv
+# Only the first comma separates key and value; surrounding quotes are optional.
+item_self_refilling_pheromone_perfume_name,“本源”自动补充费洛蒙香水
+item_self_refilling_pheromone_perfume_desc,使用后，与当前顾客的交易收益将提升25%。你同时只能获得一种香水效果的增益。会自动补充。
+item_self_refilling_pheromone_perfume_flavor,“本源”香水的高端版本。瓶盖里的“同步”香水储液仓会自发地嬗变为调制信息素。
+item_wine_superyeast_infinite_name,超级酵母生物反应器
+item_wine_superyeast_infinite_desc,超级酵母的无限来源。发酵开始时将返回物品栏，而不会被消耗。
+item_wine_superyeast_infinite_flavor,一个能够自我维持并不断重新生长出超级酵母的培养缸。
+item_wine_yeast_red_infinite_name,合成酵母生物反应器
+item_wine_yeast_red_infinite_desc,合成酵母的无限来源。发酵开始时将返回物品栏，而不会被消耗。
+item_wine_yeast_red_infinite_flavor,一个能够自我维持并不断合成出类酵母物质的“培养缸”。
+option_autostart_check_label,启用自动酿造质量检查
+option_autostart_check_tooltip,开启时：超级酵母生物反应器只在目标酒质量≥6 时自动开始发酵；合成酵母生物反应器只在质量≤0 或瓶内只有水时自动开始。关闭后：放入这两种生物反应器即无条件开始发酵（仍需至少 749ml 水且瓶子未在发酵）。

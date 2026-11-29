@@ -1,0 +1,13 @@
+# key,value — loaded by ModLoader from Localization/<locale>.csv
+# Only the first comma separates key and value; surrounding quotes are optional.
+item_self_refilling_pheromone_perfume_name,"""Source"" Self-Refilling Pheromone Perfume"
+item_self_refilling_pheromone_perfume_desc,"After use, trade income with the current customer is increased by 25%. Only one perfume effect can be active at a time. Refills automatically."
+item_self_refilling_pheromone_perfume_flavor,"A high-end version of the ""Source"" pheromone perfume. The ""Sync"" perfume reservoir in the cap spontaneously transmutes into tailored pheromones."
+item_wine_superyeast_infinite_name,Super Yeast Bioreactor
+item_wine_superyeast_infinite_desc,"An infinite source of super yeast. Returns to your inventory when fermentation starts instead of being consumed."
+item_wine_superyeast_infinite_flavor,"A self-sustaining culture tank that keeps regrowing super yeast."
+item_wine_yeast_red_infinite_name,Synthetic Yeast Bioreactor
+item_wine_yeast_red_infinite_desc,"An infinite source of synthetic yeast. Returns to your inventory when fermentation starts instead of being consumed."
+item_wine_yeast_red_infinite_flavor,"A self-sustaining ""culture tank"" that keeps synthesizing yeast-like matter."
+option_autostart_check_label,Enable the auto-brewing quality check
+option_autostart_check_tooltip,"When on: the Super Yeast Bioreactor only starts fermentation automatically when the prospective wine score is >= 6 (master vintage); the Synthetic Yeast Bioreactor only starts when the score is <= 0 or the bottle contains water only. When off: either bioreactor starts fermentation unconditionally (at least 749 ml of water and an idle bottle are still required)."
