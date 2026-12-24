@@ -4,12 +4,12 @@
 
 添加了 **“同步”自动补充神经活性香水** 的 **“本源”** 版本：
 
-![](https://i.postimg.cc/gj2MCHzJ/2026-11-29-a.png)
+![](https://raw.githubusercontent.com/a-65536/Mod-ProbablyStolen-AccumulationLab/refs/heads/main/Workshop/pictures/self_refilling_pheromone_perfume.png)
 
 添加了 **酵母生物反应器** 的 **超级酵母** 与 **合成酵母** 版本：
 
-![](https://i.postimg.cc/VkQqMWxC/2026-11-29-b.png)\
-![](https://i.postimg.cc/qvVsnxPn/2026-11-29-c.png)
+![](https://raw.githubusercontent.com/a-65536/Mod-ProbablyStolen-AccumulationLab/refs/heads/main/Workshop/pictures/wine_superyeast_infinite.png)\
+![](https://raw.githubusercontent.com/a-65536/Mod-ProbablyStolen-AccumulationLab/refs/heads/main/Workshop/pictures/wine_yeast_red_infinite.png)
 
 # 设置
 
